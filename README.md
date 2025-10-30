@@ -1,1 +1,1 @@
-"# Data-Sturcture-Using-C" 
+It contains structures and algorithms stuff.
